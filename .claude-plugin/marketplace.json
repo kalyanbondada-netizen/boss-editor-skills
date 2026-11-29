@@ -1,0 +1,14 @@
+{
+  "name": "boss-editor-skills",
+  "owner": { "name": "Boss Editor" },
+  "metadata": {
+    "description": "Video editing, animation, motion graphics and sound skills from the Boss Editor workspace."
+  },
+  "plugins": [
+    {
+      "name": "boss-editor-video",
+      "source": "./plugins/boss-editor-video",
+      "description": "45 skills: talking-head edits, anime and other animated styles, HyperFrames and Remotion motion graphics, AI video prompt studios, Premiere/After Effects/Resolve hand-off, and sound (earshot, real-sound, voicestudio)."
+    }
+  ]
+}
