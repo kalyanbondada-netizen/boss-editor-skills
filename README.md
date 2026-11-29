@@ -1,4 +1,4 @@
-# Boss Editor skills
+﻿# Boss Editor skills
 
 **Made by Suvan Bondada.** Free to use (MIT license).
 
@@ -11,7 +11,7 @@
 In Claude Code or the Claude desktop app (Code tab), type:
 
 ```
-/plugin marketplace add kalyanbondada-netizen/boss-editor-skills
+/plugin marketplace add suvan76918-vk/boss-editor-skills
 /plugin install boss-editor-video@boss-editor-skills
 ```
 
@@ -20,7 +20,7 @@ To get new versions later: `/plugin marketplace update boss-editor-skills`.
 **Option 2: copy the files**
 
 ```powershell
-git clone https://github.com/kalyanbondada-netizen/boss-editor-skills.git
+git clone https://github.com/suvan76918-vk/boss-editor-skills.git
 cd boss-editor-skills
 powershell -ExecutionPolicy Bypass -File .\install.ps1
 ```
@@ -41,7 +41,7 @@ Restart Claude afterwards. You don't have to name skills: Claude picks the right
 
 ## Before you start
 
-- Some skills point to folders on the original PC (`C:\Users\Deeraj\OneDrive\AII\Boss-Editor\…`, the `tools/` scripts, the `06 Assets` libraries). Those parts won't work until you make your own workspace. Claude will say when something is missing.
+- Some skills point to folders on the original PC (`C:\Users\Deeraj\OneDrive\AII\Boss-Editor\â€¦`, the `tools/` scripts, the `06 Assets` libraries). Those parts won't work until you make your own workspace. Claude will say when something is missing.
 - Most coded skills need **Node.js** and **FFmpeg** installed. talking-head-editor and raw-cut also need **Python**.
 - my-editor and my-style hold Suvan's editing rules and look. Change them to make them yours.
 - Skills that came from other open-source projects keep their own `LICENSE` file (claude-motion, earshot, real-sound, leviathan, teardown, video-use: MIT; HyperFrames skills: Apache-2.0).
