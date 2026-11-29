@@ -1,6 +1,6 @@
-﻿# Boss Editor skills
+# Boss Editor skills
 
-**Made by Suvan Bondada.** Free to use (MIT license).
+**Made by Suvan.** Free to use (MIT license).
 
 60 video editing, animation, motion graphics and sound skills for Claude Code and the Claude desktop app, all in one folder: [`skills/`](skills/). This repo has skills only. Tools, sound libraries, B-roll and fonts are not included.
 
@@ -11,7 +11,7 @@
 In Claude Code or the Claude desktop app (Code tab), type:
 
 ```
-/plugin marketplace add suvan76918-vk/boss-editor-skills
+/plugin marketplace add kalyanbondada-netizen/boss-editor-skills
 /plugin install boss-editor-video@boss-editor-skills
 ```
 
@@ -20,7 +20,7 @@ To get new versions later: `/plugin marketplace update boss-editor-skills`.
 **Option 2: copy the files**
 
 ```powershell
-git clone https://github.com/suvan76918-vk/boss-editor-skills.git
+git clone https://github.com/kalyanbondada-netizen/boss-editor-skills.git
 cd boss-editor-skills
 powershell -ExecutionPolicy Bypass -File .\install.ps1
 ```

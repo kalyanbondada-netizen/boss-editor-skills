@@ -2,7 +2,7 @@
   "name": "boss-editor-video",
   "version": "1.1.0",
   "description": "Free video editing, animation, motion graphics and sound skills for Claude.",
-  "author": { "name": "Suvan Bondada" },
+  "author": { "name": "Suvan" },
   "license": "MIT",
   "skills": "./skills/"
 }
