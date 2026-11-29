@@ -2,7 +2,7 @@
 
 **Made by Suvan.** Free to use (MIT license).
 
-60 video editing, animation, motion graphics and sound skills for Claude Code and the Claude desktop app, all in one folder: [`skills/`](skills/). This repo has skills only. Tools, sound libraries, B-roll and fonts are not included.
+65 video editing, animation, motion graphics and sound skills for Claude Code and the Claude desktop app, all in one folder: [`skills/`](skills/). This repo has skills only. Tools, sound libraries, B-roll and fonts are not included.
 
 ## Install
 
@@ -33,9 +33,9 @@ Restart Claude afterwards. You don't have to name skills: Claude picks the right
 | --- | --- |
 | Rules and house style | my-editor, my-style, harness2 |
 | Talking-head edits | talking-head-editor, raw-cut, telugu-captions, video-use, talking-head-recut, embedded-captions |
-| Anime and animation styles (coded, free) | leviathan (cel anime), lemo-opuscar (oil paint, watercolor, ukiyo-e, satellite briefing, exploded teardown), vox-collage-explainer, hyperframes-animation, hyperframes-keyframes |
+| Anime and animation styles (coded, free) | leviathan (cel anime), lemo-opuscar (99 film styles: oil paint, watercolor, ukiyo-e, stickman, crayon picture book, blueprint, art deco), anidoodle (32 hand-drawn styles: pencil and watercolour, marker comic, cut paper, charcoal, pixel art), huashu-art-motion (paintings that move + Kurzgesagt / Vox / whiteboard / 3Blue1Brown explainer styles), vox-collage-explainer, hyperframes-animation, hyperframes-keyframes |
 | AI video prompt studios | 3d-animation, cartoon-episodes, documentary, commercial-pipeline, skeleton-ads, song-style-ad, talking-object, claymation, paper-animation, motion-design |
-| Motion graphics and launch videos | motion-graphics, product-launch-video, general-video, faceless-explainer, slideshow, music-to-video, hyperframes, hyperframes-core, hyperframes-creative, hyperframes-cli, hyperframes-studio, hyperframes-registry, remotion-to-hyperframes, media-use, motion-director, claude-motion, teardown, remotion-* (12) |
+| Motion graphics and launch videos | brag, brag-slim (your app or website → 20-second launch video), vox-director (Vox paper-collage videos, needs a paid Atlas Cloud key), motion-graphics, product-launch-video, general-video, faceless-explainer, slideshow, music-to-video, hyperframes, hyperframes-core, hyperframes-creative, hyperframes-cli, hyperframes-studio, hyperframes-registry, remotion-to-hyperframes, media-use, motion-director, claude-motion, teardown, remotion-* (12) |
 | Sound and voice | earshot, real-sound, hyperframes-audio, voicestudio |
 | Research and hand-off | creator-video-analysis, adobe-handoff, resolve-handoff |
 
@@ -44,4 +44,9 @@ Restart Claude afterwards. You don't have to name skills: Claude picks the right
 - Some skills point to folders on the original PC (`C:\Users\Deeraj\OneDrive\AII\Boss-Editor\...`, the `tools/` scripts, the `06 Assets` libraries). Those parts won't work until you make your own workspace. Claude will say when something is missing.
 - Most coded skills need **Node.js** and **FFmpeg** installed. talking-head-editor and raw-cut also need **Python**.
 - my-editor and my-style hold Suvan's editing rules and look. Change them to make them yours.
-- Skills that came from other open-source projects keep their own `LICENSE` file (claude-motion, earshot, real-sound, leviathan, teardown, video-use: MIT; HyperFrames skills: Apache-2.0).
+- Skills that came from other open-source projects keep their own `LICENSE` file (claude-motion, earshot, real-sound, leviathan, teardown, video-use, brag, brag-slim, huashu-art-motion, vox-director: MIT; HyperFrames skills and anidoodle: Apache-2.0; lemo-opuscar: SKILL.md CC BY-NC 4.0, scripts MIT). Each of these has a `NOTICE.md` naming the original author and repo.
+
+## More free skills (not copied here)
+
+- **Manim** for math animations: `pip install manim`, then use any Manim skill.
+- Seven Indian mythology reel styles (folk scroll, cutout puppets, temple diorama, painterly storybook, cinematic cel, chibi, pixel art) shared by Ishan Sharma: [Google Drive folder](https://drive.google.com/drive/folders/1yQGjPJYCUqKh_9SYBAgmNMYtHyyzX2Ws). They have no licence for re-sharing, so download them from there.
