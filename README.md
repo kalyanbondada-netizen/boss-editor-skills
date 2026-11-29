@@ -41,7 +41,7 @@ Restart Claude afterwards. You don't have to name skills: Claude picks the right
 
 ## Before you start
 
-- Some skills point to folders on the original PC (`C:\Users\Deeraj\OneDrive\AII\Boss-Editor\â€¦`, the `tools/` scripts, the `06 Assets` libraries). Those parts won't work until you make your own workspace. Claude will say when something is missing.
+- Some skills point to folders on the original PC (`C:\Users\Deeraj\OneDrive\AII\Boss-Editor\...`, the `tools/` scripts, the `06 Assets` libraries). Those parts won't work until you make your own workspace. Claude will say when something is missing.
 - Most coded skills need **Node.js** and **FFmpeg** installed. talking-head-editor and raw-cut also need **Python**.
 - my-editor and my-style hold Suvan's editing rules and look. Change them to make them yours.
 - Skills that came from other open-source projects keep their own `LICENSE` file (claude-motion, earshot, real-sound, leviathan, teardown, video-use: MIT; HyperFrames skills: Apache-2.0).
