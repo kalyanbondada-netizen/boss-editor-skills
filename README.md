@@ -9,7 +9,7 @@ The video editing, animation, motion graphics and sound skills from the Boss Edi
 In Claude Code or the Claude desktop app (Code tab), type:
 
 ```
-/plugin marketplace add <github-user>/boss-editor-skills
+/plugin marketplace add kalyanbondada-netizen/boss-editor-skills
 /plugin install boss-editor-video@boss-editor-skills
 ```
 
@@ -18,7 +18,7 @@ To get new versions later: `/plugin marketplace update boss-editor-skills`.
 **Option 2: copy the files**
 
 ```powershell
-git clone https://github.com/<github-user>/boss-editor-skills.git
+git clone https://github.com/kalyanbondada-netizen/boss-editor-skills.git
 cd boss-editor-skills
 powershell -ExecutionPolicy Bypass -File .\install.ps1
 ```
