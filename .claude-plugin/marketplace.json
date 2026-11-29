@@ -1,14 +1,15 @@
 {
   "name": "boss-editor-skills",
-  "owner": { "name": "Boss Editor" },
+  "owner": { "name": "Suvan Bondada" },
   "metadata": {
-    "description": "Video editing, animation, motion graphics and sound skills from the Boss Editor workspace."
+    "description": "Free video editing, animation, motion graphics and sound skills for Claude, made by Suvan Bondada."
   },
   "plugins": [
     {
       "name": "boss-editor-video",
-      "source": "./plugins/boss-editor-video",
-      "description": "45 skills: talking-head edits, anime and other animated styles, HyperFrames and Remotion motion graphics, AI video prompt studios, Premiere/After Effects/Resolve hand-off, and sound (earshot, real-sound, voicestudio)."
+      "source": "./",
+      "description": "60 skills: talking-head edits, anime and other animation styles, HyperFrames and Remotion motion graphics, AI video prompt studios, Premiere/After Effects/Resolve hand-off, and sound (earshot, real-sound, voicestudio).",
+      "author": { "name": "Suvan Bondada" }
     }
   ]
 }
